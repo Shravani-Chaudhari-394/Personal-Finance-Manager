@@ -1,0 +1,11 @@
+System Requirements
+•	Python 3.9 or above
+•	VS Code (recommended)
+•	Windows / Linux / macOS
+Installation Steps
+1.	Download and extract the ZIP file
+2.	Open the folder in VS Code
+3.	Open terminal in VS Code
+4.	Run the application: python main.py
+No External Libraries Required
+The project uses only Python standard libraries (csv, os, shutil, datetime).
